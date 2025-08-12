@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "49358996066",
+    "project_id": "fir-crudnoteapp",
+    "storage_bucket": "fir-crudnoteapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:49358996066:android:23d996ac09a4b42599073b",
+        "android_client_info": {
+          "package_name": "com.example.firebasecrudnoteapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeAg74ZDgnTXIYH7liJJtMfWfc0fD0ZcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
